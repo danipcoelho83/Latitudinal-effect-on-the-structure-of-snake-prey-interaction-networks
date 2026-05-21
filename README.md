@@ -52,9 +52,6 @@ A `.csv` file containing:
 ## Author
 Daniela Pinto-Coelho
 
-## Associated study
-Latitudinal effect on the structure of snake-prey interaction networks is mediated by snake species richness
-
 
 #### Nestedness Analysis (NODF2) ####
 
@@ -270,3 +267,6 @@ Spatial autocorrelation is modeled using GLS with:
 ## Author
 Daniela Pinto-Coelho
 
+
+## Associated study
+Latitudinal effect on the structure of snake-prey interaction networks is mediated by snake species richness
